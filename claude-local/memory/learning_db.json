@@ -1,0 +1,86 @@
+{
+    "GlobalMetrics":  {
+                          "TotalProjects":  42,
+                          "TotalSuccess":  34,
+                          "TotalFailures":  8
+                      },
+    "RepairStrategies":  {
+                             "TotalRepairs":  24,
+                             "Successes":  0,
+                             "Failures":  0
+                         },
+    "FrameworkScores":  {
+                            "Electron":  {
+                                             "Score":  100,
+                                             "Successes":  1,
+                                             "Failures":  0
+                                         },
+                            "Python":  {
+                                           "Score":  81,
+                                           "Successes":  35,
+                                           "Failures":  8
+                                       },
+                            "Node":  {
+                                         "Score":  100,
+                                         "Successes":  1,
+                                         "Failures":  0
+                                     },
+                            "Flask":  {
+                                          "Score":  100,
+                                          "Successes":  1,
+                                          "Failures":  0
+                                      },
+                            "FastAPI":  {
+                                            "Score":  100,
+                                            "Successes":  1,
+                                            "Failures":  0
+                                        },
+                            "React":  {
+                                          "Score":  100,
+                                          "Successes":  1,
+                                          "Failures":  0
+                                      }
+                        },
+    "RepairPatterns":  [
+                           {
+                               "ErrorType":  "pytest failed: ============================= test session starts ============================= platf",
+                               "SuccessfulStrategy":  "Aider auto-repair applied based on historical intelligence"
+                           },
+                           {
+                               "ErrorType":  "pytest failed: ============================= test session starts ============================= platf",
+                               "SuccessfulStrategy":  "Aider auto-repair applied based on historical intelligence"
+                           },
+                           {
+                               "ErrorType":  "pytest failed: D:\\AI\\claude-local\\projects\\SciFiCalculatorApp\\.venv\\Scripts\\python.exe: No module na",
+                               "SuccessfulStrategy":  "Aider auto-repair applied based on historical intelligence"
+                           },
+                           {
+                               "ErrorType":  "pytest failed: ============================= test session starts ============================= platf",
+                               "SuccessfulStrategy":  "Aider auto-repair applied based on historical intelligence"
+                           },
+                           {
+                               "ErrorType":  "pytest failed: ============================= test session starts ============================= platf",
+                               "SuccessfulStrategy":  "Aider auto-repair applied based on historical intelligence"
+                           },
+                           {
+                               "ErrorType":  "pytest failed: ============================= test session starts ============================= platf",
+                               "SuccessfulStrategy":  "Aider auto-repair applied based on historical intelligence"
+                           },
+                           {
+                               "ErrorType":  "pytest failed: ============================= test session starts ============================= platf",
+                               "SuccessfulStrategy":  "Aider auto-repair applied based on historical intelligence"
+                           },
+                           {
+                               "ErrorType":  "pytest failed: D:\\AI\\claude-local\\projects\\BMWChennaiShowroomSite\\.venv\\Scripts\\python.exe: No modul",
+                               "SuccessfulStrategy":  "Aider auto-repair applied based on historical intelligence"
+                           },
+                           {
+                               "ErrorType":  "pytest failed: ============================= test session starts ============================= platf",
+                               "SuccessfulStrategy":  "Aider auto-repair applied based on historical intelligence"
+                           },
+                           {
+                               "ErrorType":  "pytest failed: ============================= test session starts ============================= platf",
+                               "SuccessfulStrategy":  "Aider auto-repair applied based on historical intelligence"
+                           }
+                       ]
+}

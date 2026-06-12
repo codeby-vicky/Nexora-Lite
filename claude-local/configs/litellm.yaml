@@ -1,0 +1,5 @@
+model_list:
+  - model_name: ollama/gemma4:latest
+    litellm_params:
+      model: ollama/gemma4:latest
+      api_base: http://localhost:11434

@@ -1,0 +1,19 @@
+[2026-05-06 18:03:56] [INFO] === Full AI Stack Startup ===
+[2026-05-06 18:03:56] [INFO] Workspace: D:\AI\Workspace
+[2026-05-06 18:03:56] [INFO] System: ASUS-TUF
+[2026-05-06 18:03:57] [INFO] RAM: 15.7GB
+[2026-05-06 18:03:57] [INFO] --- Step 1: Ollama Service ---
+[2026-05-06 18:03:59] [OK] Ollama already running with 6 models
+[2026-05-06 18:03:59] [OK]   [OK] qwen2.5-coder:14b (Primary Coder)
+[2026-05-06 18:03:59] [OK]   [OK] qwen3:8b (Secondary/Fast)
+[2026-05-06 18:03:59] [INFO] --- Step 2: LiteLLM Proxy ---
+[2026-05-06 18:04:02] [INFO] Starting LiteLLM proxy...
+[2026-05-06 18:05:17] [WARN] LiteLLM may still be starting. Will proceed...
+[2026-05-06 18:05:17] [INFO] --- Step 3: Environment Configuration ---
+[2026-05-06 18:05:17] [OK] Environment variables set
+[2026-05-06 18:05:17] [INFO] --- Step 4: VS Code ---
+[2026-05-06 18:05:17] [OK] VS Code launched with workspace: D:\AI\Workspace
+[2026-05-06 18:05:17] [INFO] --- Step 5: Claude Code ---
+[2026-05-06 18:05:17] [OK] Ready to launch Claude Code
+[2026-05-06 18:05:17] [INFO] === Stack startup complete ===
+[2026-05-06 18:05:17] [INFO] Log saved to: D:\AI\Logs\full_stack_20260506_180356.log

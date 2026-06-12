@@ -1,0 +1,60 @@
+{
+    // ============================================================
+    // VS Code Workspace Settings for AI Development
+    // D:\AI\Workspace\.vscode\settings.json
+    // ============================================================
+
+    // Editor Settings
+    "editor.fontSize": 14,
+    "editor.fontFamily": "'Cascadia Code', 'Fira Code', Consolas, monospace",
+    "editor.fontLigatures": true,
+    "editor.formatOnSave": true,
+    "editor.suggestSelection": "first",
+    "editor.tabSize": 4,
+    "editor.wordWrap": "on",
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": "active",
+    "editor.minimap.enabled": false,
+
+    // Terminal
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "terminal.integrated.fontSize": 13,
+
+    // Python Configuration
+    "python.defaultInterpreterPath": "python",
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.autoImportCompletions": true,
+
+    // Java Configuration
+    "java.configuration.updateBuildConfiguration": "automatic",
+
+    // Continue Extension - Ollama Integration
+    "continue.enableTabAutocomplete": true,
+
+    // Error Lens
+    "errorLens.enabledDiagnosticLevels": ["error", "warning"],
+    "errorLens.fontWeight": "500",
+
+    // GitLens
+    "gitlens.codeLens.enabled": true,
+    "gitlens.currentLine.enabled": true,
+
+    // File Associations
+    "files.associations": {
+        "*.py": "python",
+        "*.java": "java",
+        "*.json": "json",
+        "*.yaml": "yaml",
+        "*.yml": "yaml"
+    },
+
+    // Exclude from search
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/.git": true,
+        "**/node_modules": true,
+        "**/*.pyc": true,
+        "**/target": true,
+        "**/.idea": true
+    }
+}

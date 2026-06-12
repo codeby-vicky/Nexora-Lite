@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">My Website</div >
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/models">Models</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Welcome to Our Platform!</h1>
+            <p>We provide cutting-edge solutions for your needs. Explore our services today.</p>
+            <a href="/models" class="button">View Models</a>
+        </section>
+
+        <section class="content-section">
+            <h2>What We Offer</h2>
+            <p>Our platform is designed to be intuitive and powerful, helping you achieve your goals efficiently.</p>
+            <div class="model-grid">
+                <div class="model-card">
+                    <h3>Feature One</h3>
+                    <p>Detailed description of the first key feature.</p>
+                </div>
+                <div class="model-card">
+                    <h3>Feature Two</h3>
+                    <p>Detailed description of the second key feature.</p>
+                </div>
+                <div class="model-card">
+                    <h3>Feature Three</h3>
+                    <p>Detailed description of the third key feature.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 My Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>

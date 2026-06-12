@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="history-dashboard">
+    <h2>Conversion History</h2>
+    <p class="subtitle">Review all your past conversion jobs, performance metrics, and download logs.</p>
+
+    <div class="stats-grid">
+        <div class="stat-card glassmorphism">
+            <div class="stat-icon">📊</div>
+            <h3 id="total-conversions">0</h3>
+            <p>Total Conversions</p>
+        </div>
+        <div class="stat-card glassmorphism">
+            <div class="stat-icon">✅</div>
+            <h3 id="success-rate">0%</h3>
+            <p>Success Rate</p>
+        </div>
+        <div class="stat-card glassmorphism">
+            <div class="stat-icon">⏱️</div>
+            <h3 id="avg-time">0 min</h3>
+            <p>Avg. Processing Time</p>
+        </div>
+    </div>
+
+    <div class="history-list glassmorphism">
+        <h3>Recent Jobs</h3>
+        <div id="job-list">
+            <!-- Job cards will be injected here -->
+            <p class="placeholder-text">Loading conversion history...</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

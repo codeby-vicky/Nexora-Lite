@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero-dashboard">
+    <div class="hero-content">
+        <h1>The Premium Document Conversion Suite</h1>
+        <p class="subtitle">Convert any document format (DOCX, XLSX, JPG, etc.) into high-quality, professional PDFs with unmatched fidelity and speed.</p>
+        <div class="upload-area glassmorphism" id="drop-zone">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" fill="#00bcd4" opacity="0.2"/>
+                <path d="M12 22V12L22 2V12" stroke="#00bcd4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div class="drop-text">Drag & Drop your files here, or click to browse.</div>
+            <small>Supports DOCX, XLSX, JPG, PNG, PDF, and more.</small>
+            <input type="file" id="file-input" multiple hidden>
+            <button class="btn-cta" onclick="document.getElementById('file-input').click()">Select Files</button>
+        </div>
+        <div class="quick-actions">
+            <div class="card action-card">
+                <h3>OCR Scan</h3>
+                <p>Convert images to searchable PDFs.</p>
+                <button class="btn-secondary" data-action="ocr">Start OCR</button>
+            </div>
+            <div class="card action-card">
+                <h3>Merge PDFs</h3>
+                <p>Combine multiple documents into one file.</p>
+                <button class="btn-secondary" data-action="merge">Merge Files</button>
+            </div>
+            <div class="card action-card">
+                <h3>AI Optimize</h3>
+                <p>Correct formatting and optimize layout.</p>
+                <button class="btn-secondary" data-action="ai">Optimize Layout</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="conversion-queue">
+        <h2>Conversion Queue (<span id="file-count">0</span> files selected)</h2>
+        <div id="file-list" class="file-list">
+            <!-- File cards will be injected here -->
+            <p class="placeholder-text">No files selected yet. Drag and drop files above.</p>
+        </div>
+        <button id="convert-btn" class="btn-cta" disabled>Start Conversion</button>
+    </section>
+</section>
+{% endblock %}

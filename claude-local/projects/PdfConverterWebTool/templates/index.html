@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word to PDF Converter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>📄 Word Document to PDF Converter</h1>
+        <p>Upload your Microsoft Word document (.docx) and convert it to PDF format instantly.</p>
+
+        <form id="uploadForm">
+            <div class="form-group">
+                <label for="fileInput">Select Word Document:</label>
+                <input type="file" id="fileInput" name="file" accept=".docx" required>
+            </div>
+            <button type="submit" id="convertButton">Convert to PDF</button>
+        </form>
+
+        <div id="message" class="message hidden"></div>
+        <div id="downloadArea" class="download-area hidden">
+            <h2>Conversion Successful!</h2>
+            <p>Your PDF is ready for download.</p>
+            <a id="downloadLink" class="button primary" download>Download PDF</a>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

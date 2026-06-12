@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">My Website</div >
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/models">Models</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Explore Our Models</h1>
+            <p>Discover our comprehensive range of products, designed for every need and lifestyle.</p>
+            <a href="/" class="button">Back to Home</a>
+        </section>
+
+        <section class="content-section">
+            <h2>Featured Products</h2>
+            <div class="model-grid">
+                <div class="model-card">
+                    <h4 class="model-name">Product Alpha</h4>
+                    <p>The perfect blend of performance and efficiency.</p>
+                    <a href="#" class="button">View Details</a>
+                </div>
+                <div class="model-card">
+                    <h4 class="model-name">Product Beta</h4>
+                    <p>Premium solution for modern professional needs.</p>
+                    <a href="#" class="button">View Details</a>
+                </div>
+                <div class="model-card">
+                    <h4 class="model-name">Product Gamma</h4>
+                    <p>The future of technology, redefined.</p>
+                    <a href="#" class="button">View Details</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 My Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>

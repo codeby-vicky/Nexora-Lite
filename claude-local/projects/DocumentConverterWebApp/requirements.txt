@@ -1,0 +1,2 @@
+# Add pytest here if it is a required dependency for the application to run tests
+pytest

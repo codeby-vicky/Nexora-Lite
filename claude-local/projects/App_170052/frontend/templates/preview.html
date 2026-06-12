@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="pdf-preview-container glassmorphism">
+    <div class="preview-controls">
+        <button id="prev-page" class="btn-secondary" disabled>&lt; Previous</button>
+        <span id="page-info">Page 1 of 1</span>
+        <button id="next-page" class="btn-secondary" disabled>Next &gt;</button>
+        <button class="btn-cta" id="download-pdf">Download PDF</button>
+    </div>
+    
+    <div class="pdf-viewer-wrapper">
+        <!-- This area simulates the embedded PDF viewer (e.g., using PDF.js) -->
+        <div id="pdf-viewer" class="pdf-page">
+            <div class="page-content">
+                <h1>[PDF Preview Area]</h1>
+                <p>This area simulates an embedded, interactive PDF viewer (like PDF.js).</p>
+                <p>The document content is rendered here, allowing zoom, navigation, and page thumbnail viewing.</p>
+                <div class="mock-page-break"></div>
+                <p>Page 2 content...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="preview-sidebar">
+        <h4>Page Thumbnails</h4>
+        <div class="thumbnail-grid">
+            <div class="thumbnail active">Page 1</div>
+            <div class="thumbnail">Page 2</div>
+            <div class="thumbnail">Page 3</div>
+        </div>
+    </div>
+</section>
+{% endblock %}

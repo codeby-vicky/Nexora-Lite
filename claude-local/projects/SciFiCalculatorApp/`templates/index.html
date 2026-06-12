@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sci-Fi Calculator</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            background-color: #0a192f;
+            color: #64ffda;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background-color: #112233;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(100, 255, 218, 0.2);
+            width: 90%;
+            max-width: 500px;
+        }
+        h1 {
+            text-align: center;
+            color: #64ffda;
+            margin-bottom: 20px;
+            text-shadow: 0 0 5px #64ffda;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="number"], select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #33476e;
+            border-radius: 5px;
+            box-sizing: border-box;
+            background-color: #0a192f;
+            color: #64ffda;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #64ffda;
+            color: #0a192f;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #4cd9c2;
+        }
+        #result {
+            margin-top: 25px;
+            padding: 15px;
+            border: 2px dashed #33476e;
+            border-radius: 5px;
+            text-align: center;
+            min-height: 50px;
+        }
+        .error {
+            color: #ff6b6b;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌌 Sci-Fi Calculator</h1>
+        <p>Calculate cosmic values using advanced temporal and spatial metrics.</p>
+
+        <form id="calculator-form">
+            <label for="value1">Primary Value (V1):</label>
+            <input type="number" id="value1" required value="100">
+
+            <label for="value2">Secondary Value (V2):</label>
+            <input type="number" id="value2" required value="5">
+
+            <label for="operation">Operation Type:</label>
+            <select id="operation" required>
+                <option value="warp">🚀 Warp Factor (V1 * V2)</option>
+                <option value="dilation">⏳ Time Dilation (V1 / V2)</option>
+                <option value="energy">⚡ Energy Output (V1 + V2)</option>
+            </select>
+
+            <button type="submit">Calculate Cosmic Value</button>
+        </form>
+
+        <div id="result">
+            Awaiting calculation...
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('calculator-form').addEventListener('submit', async function(event) {
+            event.preventDefault();
+
+            const value1 = parseFloat(document.getElementById('value1').value);
+            const value2 = parseFloat(document.getElementById('value2').value);
+            const operation = document.getElementById('operation').value;
+            const resultDiv = document.getElementById('result');
+
+            resultDiv.innerHTML = "Calculating cosmic metrics...";
+            resultDiv.classList.remove('error');
+
+            try {
+                const response = await fetch('/api/calculate', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        value1: value1,
+                        value2: value2,
+                        operation: operation
+                    })
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    resultDiv.innerHTML = `
+                        <h2 style="color: #64ffda;">✨ Calculation Complete! ✨</h2>
+                        <p><strong>Result:</strong> ${data.result.toLocaleString()} ${data.unit}</p>
+                        <p style="font-size: 0.9em; margin-top: 10px;">(Based on ${operation} metric)</p>
+                    `;
+                    resultDiv.classList.remove('error');
+                } else {
+                    resultDiv.innerHTML = `<h2 class="error">Error: ${data.error}</h2>`;
+                    resultDiv.classList.add('error');
+                }
+
+            } catch (error) {
+                resultDiv.innerHTML = `<h2 class="error">Connection Error: Could not reach the central processing unit.</h2>`;
+                resultDiv.classList.add('error');
+                console.error('Fetch error:', error);
+            }
+        });
+    </script>
+</body>
+</html>

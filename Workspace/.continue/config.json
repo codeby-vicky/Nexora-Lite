@@ -1,0 +1,26 @@
+{
+    "models": [
+        {
+            "title": "Qwen 2.5 Coder 14B (Local)",
+            "provider": "ollama",
+            "model": "qwen2.5-coder:14b",
+            "apiBase": "http://localhost:11434",
+            "contextLength": 32768
+        },
+        {
+            "title": "Qwen 3 8B (Local Fast)",
+            "provider": "ollama",
+            "model": "qwen3:8b",
+            "apiBase": "http://localhost:11434",
+            "contextLength": 16384
+        }
+    ],
+    "tabAutocompleteModel": {
+        "title": "Qwen 2.5 Coder 14B (Autocomplete)",
+        "provider": "ollama",
+        "model": "qwen2.5-coder:14b",
+        "apiBase": "http://localhost:11434"
+    },
+    "allowAnonymousTelemetry": false,
+    "docs": []
+}

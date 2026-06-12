@@ -1,0 +1,495 @@
+{
+    "Conversations":  [
+                          {
+                              "ResponseSnippet":  "Generated new architecture layout",
+                              "Timestamp":  "2026-05-12T13:20:06.0199281+05:30",
+                              "Prompt":  "Create a production-grade cinematic 3D BMW launch event website for unveiling a brand-new BMW luxury performance car during a grand opening ceremony.  The final experience must feel:  futuristic cinem",
+                              "ProjectName":  "BmwVisionLaunchStudio"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-12T13:24:38.0127416+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "BmwVisionLaunchStudio"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-12T13:40:05.1993766+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "BmwVisionLaunchStudio"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-12T15:19:20.3015032+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "BmwVisionLaunchStudio"
+                          },
+                          {
+                              "ResponseSnippet":  "Generated new architecture layout",
+                              "Timestamp":  "2026-05-13T11:01:40.4597057+05:30",
+                              "Prompt":  "Create a production-grade cinematic 3D BMW launch event website for unveiling a brand-new BMW luxury performance car during a grand opening ceremony.  The final experience must feel:  * futuristic * c",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T11:23:07.9482654+05:30",
+                              "Prompt":  "Windows PowerShell Copyright (C) Microsoft Corporation. All rights reserved.  Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows  PS C:\\Users\\ASUS\u003e cd D:\\AI\\clau",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T11:24:24.6490250+05:30",
+                              "Prompt":  "PS D:\\AI\\claude-local\\projects\\App_105032\u003e . .venv\\Scripts\\activate . : The module \u0027.venv\u0027 could not be loaded. For more information, run \u0027Import-Module .venv\u0027. At line:1 char:3 + . .venv\\Scripts\\acti",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T11:27:41.0427353+05:30",
+                              "Prompt":  "PS D:\\AI\\claude-local\\projects\\App_105032\u003e . .venv\\Scripts\\activate . : The module \u0027.venv\u0027 could not be loaded. For more information, run \u0027Import-Module .venv\u0027. At line:1 char:3 + . .venv\\Scripts\\acti",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T11:30:02.4171144+05:30",
+                              "Prompt":  "how to run this virtual environment in that folder in powershell and i encountered this following error. PS D:\\AI\\claude-local\\projects\\App_105032\u003e . .venv\\Scripts\\activate . : The module \u0027.venv\u0027 coul",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T11:33:53.2351199+05:30",
+                              "Prompt":  "i think you didnt create the python file for running, make sure you created it, i haved faced this issue while entering these commands.. PS D:\\AI\\claude-local\\projects\\App_105032\u003e python -m venv .venv",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T12:00:11.9665928+05:30",
+                              "Prompt":  "what is this it doesnt create the local host url while running the python code..  (.venv) PS D:\\AI\\claude-local\\projects\\App_105032\u003e python main.py Application starting... Application finished success",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T12:14:51.1670537+05:30",
+                              "Prompt":  "the website in the localhost is not connecting, solve this.. Hmmm… can\u0027t reach this page 127.0.0.1 refused to connect. Try:  Checking the connection Checking the proxy and the firewall ERR_CONNECTION_",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T12:16:58.3430190+05:30",
+                              "Prompt":  "couldnt run this command.. (.venv) PS D:\\AI\\claude-local\\projects\\App_105032\u003e  pip install Flask WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connectio",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T12:26:21.0463681+05:30",
+                              "Prompt":  "again and again the problem occurs, better you automatically take down that issues and run in the cmd line for me and solve that issue in the project folder side.. solve this.. (.venv) PS D:\\AI\\claude",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T12:54:14.1802617+05:30",
+                              "Prompt":  "# Replace user:password and proxy.server:port with your actual details $env:HTTP_PROXY=\"http://user:password@proxy.server:port\" $env:HTTPS_PROXY=\"http://user:password@proxy.server:port\" how to do this",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T12:58:18.7780953+05:30",
+                              "Prompt":  "you autmatically solve this error and dont ask me to install this and that, analyse deeply and plan accordingly and execute according to the plan for the error solving..  (.venv) PS D:\\AI\\claude-local",
+                              "ProjectName":  "App_105032"
+                          },
+                          {
+                              "ResponseSnippet":  "Generated new architecture based on PROJECT_MASTER_PLAN.md",
+                              "Timestamp":  "2026-05-13T13:20:58.5608172+05:30",
+                              "Prompt":  "Create a production-grade intelligent Document to PDF Converter platform that supports multiple document formats and converts them into high-quality professional PDF files with advanced formatting pre",
+                              "ProjectName":  "App_132006"
+                          },
+                          {
+                              "ResponseSnippet":  "Generated new architecture based on PROJECT_WORK_PLAN.md",
+                              "Timestamp":  "2026-05-13T13:31:42.8355686+05:30",
+                              "Prompt":  "Create a production-grade intelligent Document to PDF Converter platform that supports multiple document formats and converts them into high-quality professional PDF files with advanced formatting pre",
+                              "ProjectName":  "App_133058"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-13T13:32:43.9097341+05:30",
+                              "Prompt":  "which ollama model you used to build this project..",
+                              "ProjectName":  "App_133058"
+                          },
+                          {
+                              "ResponseSnippet":  "Generated new architecture layout",
+                              "Timestamp":  "2026-05-13T18:45:19.1744881+05:30",
+                              "Prompt":  "Create a production-grade intelligent Document to PDF Converter platform that supports multiple document formats and converts them into high-quality professional PDF files with advanced formatting pre",
+                              "ProjectName":  "App_182118"
+                          },
+                          {
+                              "ResponseSnippet":  "Generated new architecture layout",
+                              "Timestamp":  "2026-05-14T17:33:22.5784416+05:30",
+                              "Prompt":  "Create a production-grade intelligent Document to PDF Converter platform that supports multiple document formats and converts them into high-quality professional PDF files with advanced formatting pre",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-14T17:37:04.9443077+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-14T17:40:16.8896733+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-14T17:42:22.6517404+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-14T17:43:40.5414154+05:30",
+                              "Prompt":  "analyse the error deeply and solve or change the method",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-14T17:46:50.9303248+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-14T17:48:25.4488392+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-14T17:50:30.1995142+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-14T17:53:01.5622093+05:30",
+                              "Prompt":  "restart the project in new version plan and start building it",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-14T17:54:51.9548157+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-14T17:57:30.5954848+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-14T17:59:56.9871227+05:30",
+                              "Prompt":  "Auto-Heal: Dependency",
+                              "ProjectName":  "App_170052"
+                          },
+                          {
+                              "ResponseSnippet":  "Generated new architecture layout",
+                              "Timestamp":  "2026-05-15T17:26:12.7288869+05:30",
+                              "Prompt":  "create me a simple website using html, css and js for word document to pdf converter",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T17:32:03.4669536+05:30",
+                              "Prompt":  "PS C:\\Users\\ASUS\u003e cd D:\\AI\\claude-local\\projects\\PdfConverterWebTool PS D:\\AI\\claude-local\\projects\\PdfConverterWebTool\u003e python -m venv venv PS D:\\AI\\claude-local\\projects\\PdfConverterWebTool\u003e python ",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T17:39:44.2683908+05:30",
+                              "Prompt":  "PS D:\\AI\\claude-local\\projects\\PdfConverterWebTool\u003e .\\venv\\Scripts\\Activate.ps1 (venv) PS D:\\AI\\claude-local\\projects\\PdfConverterWebTool\u003e python main.py C:\\Users\\ASUS\\AppData\\Local\\Programs\\Python\\Py",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T17:45:24.9420737+05:30",
+                              "Prompt":  "(venv) PS D:\\AI\\claude-local\\projects\\PdfConverterWebTool\u003e python app.py Traceback (most recent call last):   File \"D:\\AI\\claude-local\\projects\\PdfConverterWebTool\\app.py\", line 1, in \u003cmodule\u003e     fro",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T17:50:34.5169958+05:30",
+                              "Prompt":  "(venv) PS D:\\AI\\claude-local\\projects\\PdfConverterWebTool\u003e python app.py Traceback (most recent call last):   File \"D:\\AI\\claude-local\\projects\\PdfConverterWebTool\\app.py\", line 1, in \u003cmodule\u003e     fro",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T17:51:46.5479401+05:30",
+                              "Prompt":  "(venv) PS D:\\AI\\claude-local\\projects\\PdfConverterWebTool\u003e pip install flask WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by \u0027NewConn",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T17:56:10.3539234+05:30",
+                              "Prompt":  "(venv) PS D:\\AI\\claude-local\\projects\\PdfConverterWebTool\u003e pip install flask WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by \u0027NewConn",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T18:00:47.8737112+05:30",
+                              "Prompt":  "(venv) PS D:\\AI\\claude-local\\projects\\PdfConverterWebTool\u003e pip install flask WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by \u0027NewConn",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Generated new architecture layout",
+                              "Timestamp":  "2026-05-15T19:15:29.7909218+05:30",
+                              "Prompt":  "create a simple webiste to convert the word document into pdf",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T19:19:35.2778773+05:30",
+                              "Prompt":  "PS D:\\AI\\claude-local\\projects\\DocumentConverterWebApp\u003e .\\.venv\\Scripts\\activate .\\.venv\\Scripts\\activate : The term \u0027.\\.venv\\Scripts\\activate\u0027 is not recognized as the name of a cmdlet, function, scr",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T19:22:25.6902869+05:30",
+                              "Prompt":  "again and again same eror PS D:\\AI\\claude-local\\projects\\DocumentConverterWebApp\u003e python -m venv venv PS D:\\AI\\claude-local\\projects\\DocumentConverterWebApp\u003e .\\.venv\\Scripts\\Activate.ps1 .\\.venv\\Scrip",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T19:24:52.4591039+05:30",
+                              "Prompt":  "no its not working see this PS D:\\AI\\claude-local\\projects\\DocumentConverterWebApp\u003e \u0026 .\\.venv\\Scripts\\Activate.ps1 \u0026 : The term \u0027.\\.venv\\Scripts\\Activate.ps1\u0027 is not recognized as the name of a cmdlet",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T19:26:52.5482649+05:30",
+                              "Prompt":  "give the running cmd for  this project from first",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T19:29:38.9555983+05:30",
+                              "Prompt":  "i need that file navigation cd command",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T19:36:04.0765694+05:30",
+                              "Prompt":  "in the website it shows the network error occured like this 📄 Word Document to PDF Converter Upload your Microsoft Word document (.docx) and convert it to PDF format instantly.  Select Word Document:",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T19:41:16.0877786+05:30",
+                              "Prompt":  "in the website it shows the network error occured like this 📄 Word Document to PDF Converter Upload your Microsoft Word document (.docx) and convert it to PDF format instantly.  Select Word Document:",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-15T19:41:55.1478155+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-15T19:45:12.9696001+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-15T19:46:23.3153376+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T19:55:52.5321764+05:30",
+                              "Prompt":  "this shows this error try to solve and give the correct working fontend and backend codes properly TemplateNotFound jinja2.exceptions.TemplateNotFound: index.html  Traceback (most recent call last) Fi",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T19:58:02.5876505+05:30",
+                              "Prompt":  "superb, it converts the doc into pdf  📄 Word Document to PDF Converter Upload your Microsoft Word document (.docx) and convert it to PDF format instantly.  Select Word Document: SANTIreport.docx Conv",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-15T19:59:14.3638630+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-15T20:00:16.8846200+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-15T20:02:09.5670208+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "DocumentConverterWebApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T20:09:50.6516986+05:30",
+                              "Prompt":  "error occured while connverting the doc into pdf Not Found The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-15T20:16:04.3884385+05:30",
+                              "Prompt":  "(venv) PS D:\\AI\\claude-local\\projects\\PdfConverterWebTool\u003e python app.py  * Serving Flask app \u0027app\u0027  * Debug mode: on 2026-05-15 20:11:11,993 - INFO - WARNING: This is a development server. Do not use",
+                              "ProjectName":  "PdfConverterWebTool"
+                          },
+                          {
+                              "ResponseSnippet":  "Generated new architecture layout",
+                              "Timestamp":  "2026-05-16T18:46:17.5633503+05:30",
+                              "Prompt":  "create a simple application for scifi calculator",
+                              "ProjectName":  "SciFiCalculatorApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-16T18:55:43.8251486+05:30",
+                              "Prompt":  "this local host 0.0.0.0 takes too long and does nnot opens the website, so make sure the local servers works properly and opens the front end properly..",
+                              "ProjectName":  "SciFiCalculatorApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-16T18:58:16.6791704+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "SciFiCalculatorApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-16T18:59:23.9848688+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "SciFiCalculatorApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-16T19:00:51.9939482+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "SciFiCalculatorApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-16T19:04:11.2442232+05:30",
+                              "Prompt":  "again and again this error occurs  Hmmm… can\u0027t reach this page 0.0.0.0 took too long to respond Try:  Search the web for 0 0 0 0 Checking the connection Checking the proxy and the firewall ERR_CONNECT",
+                              "ProjectName":  "SciFiCalculatorApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-16T19:05:00.8538644+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "SciFiCalculatorApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-16T19:06:33.2438808+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "SciFiCalculatorApp"
+                          },
+                          {
+                              "ResponseSnippet":  "Generated new architecture layout",
+                              "Timestamp":  "2026-05-21T21:50:41.8550214+05:30",
+                              "Prompt":  "create a normal website for BMW car in chennai branch.",
+                              "ProjectName":  "BMWChennaiShowroomSite"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-21T21:53:53.0480740+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "BMWChennaiShowroomSite"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-21T21:56:27.0692287+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "BMWChennaiShowroomSite"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied repair strategy",
+                              "Timestamp":  "2026-05-21T21:59:06.3669968+05:30",
+                              "Prompt":  "Auto-Heal: Test",
+                              "ProjectName":  "BMWChennaiShowroomSite"
+                          },
+                          {
+                              "ResponseSnippet":  "Applied updates to codebase",
+                              "Timestamp":  "2026-05-21T22:10:06.3186510+05:30",
+                              "Prompt":  "analyse and solve within this one attempt and it needs to a working website, i need it in urgent.",
+                              "ProjectName":  "BMWChennaiShowroomSite"
+                          }
+                      ],
+    "Projects":  [
+                     {
+                         "Stack":  "Python",
+                         "ProjectName":  "BmwVisionLaunchStudio",
+                         "ProjectPath":  "D:\\AI\\claude-local\\projects\\BmwVisionLaunchStudio",
+                         "LastActivity":  "Processed prompt: Create a production-grade cinematic 3D BMW launch ...",
+                         "LastOpened":  "2026-05-12T15:19:20.4208164+05:30"
+                     },
+                     {
+                         "Stack":  "Python",
+                         "ProjectName":  "App_105032",
+                         "ProjectPath":  "D:\\AI\\claude-local\\projects\\App_105032",
+                         "LastActivity":  "Processed prompt: you autmatically solve this error and dont ask me ...",
+                         "LastOpened":  "2026-05-13T12:58:18.8396381+05:30"
+                     },
+                     {
+                         "Stack":  "Python",
+                         "ProjectName":  "App_132006",
+                         "ProjectPath":  "D:\\AI\\claude-local\\projects\\App_132006",
+                         "LastActivity":  "Processed prompt: Create a production-grade intelligent Document to ...",
+                         "LastOpened":  "2026-05-13T13:20:58.6556828+05:30"
+                     },
+                     {
+                         "Stack":  "Python",
+                         "ProjectName":  "App_133058",
+                         "ProjectPath":  "D:\\AI\\claude-local\\projects\\App_133058",
+                         "LastActivity":  "Processed prompt: which ollama model you used to build this project....",
+                         "LastOpened":  "2026-05-13T13:32:43.9208941+05:30"
+                     },
+                     {
+                         "Stack":  "Python",
+                         "ProjectName":  "App_170052",
+                         "ProjectPath":  "D:\\AI\\claude-local\\projects\\App_170052",
+                         "LastActivity":  "Processed prompt: restart the project in new version plan and start ...",
+                         "LastOpened":  "2026-05-14T17:59:57.0152922+05:30"
+                     },
+                     {
+                         "Stack":  "Python",
+                         "ProjectName":  "PdfConverterWebTool",
+                         "ProjectPath":  "D:\\AI\\claude-local\\projects\\PdfConverterWebTool",
+                         "LastActivity":  "Processed prompt: (venv) PS D:\\AI\\claude-local\\projects\\PdfConverter...",
+                         "LastOpened":  "2026-05-15T20:16:04.5285292+05:30"
+                     },
+                     {
+                         "Stack":  "Python",
+                         "ProjectName":  "DocumentConverterWebApp",
+                         "ProjectPath":  "D:\\AI\\claude-local\\projects\\DocumentConverterWebApp",
+                         "LastActivity":  "Processed prompt: superb, it converts the doc into pdf \n📄 Word Docu...",
+                         "LastOpened":  "2026-05-15T20:02:09.5757493+05:30"
+                     },
+                     {
+                         "Stack":  "Python",
+                         "ProjectName":  "SciFiCalculatorApp",
+                         "ProjectPath":  "D:\\AI\\claude-local\\projects\\SciFiCalculatorApp",
+                         "LastActivity":  "Processed prompt: this local host 0.0.0.0 takes too long and does nn...",
+                         "LastOpened":  "2026-05-16T19:00:52.0413520+05:30"
+                     },
+                     {
+                         "Stack":  "Python",
+                         "ProjectName":  "BMWChennaiShowroomSite",
+                         "ProjectPath":  "D:\\AI\\claude-local\\projects\\BMWChennaiShowroomSite",
+                         "LastActivity":  "Processed prompt: create a normal website for BMW car in chennai bra...",
+                         "LastOpened":  "2026-05-21T21:59:06.5199444+05:30"
+                     }
+                 ]
+}

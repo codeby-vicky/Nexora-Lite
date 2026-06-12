@@ -1,0 +1,7 @@
+fastapi
+pandas
+pydantic
+pypdf
+python-docx
+python-multipart
+uvicorn[standard]

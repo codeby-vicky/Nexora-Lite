@@ -1,0 +1,16 @@
+﻿=========================================
+ ANTIGRAVITY CLI + CLAUDE LOCAL REPORT
+=========================================
+Date: 05/06/2026 18:44:09
+[OK] Ollama Service is running.
+[OK] Claude Code CLI is accessible (v2.1.131 (Claude Code)).
+[OK] Default Model (qwen2.5-coder:14b) is installed.
+[OK] Environment Variables are persistent.
+[OK] Workspace is configured.
+[OK] Antigravity CLI tools in PATH.
+
+Startup Instructions:
+1. Open a new PowerShell terminal.
+2. Type 'ag-start' to begin your persistent AI session.
+3. The environment will auto-start Ollama, attach the Qwen model, and open Claude Code.
+4. Type 'ag-status' anytime to check system health.
